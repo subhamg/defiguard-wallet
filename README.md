@@ -71,7 +71,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### Quick Task (30 minutes):
 ➡ Build a basic wallet interface with Web3.js in the provided codebase.\
-➡ It should enable sending and receiving ETH.\
+➡ It should enable sending and receiving ETH.
 
 ***Note: ** This task is designed to give us insight into your approach: how you think through challenges, decide what’s important, and work efficiently under time constraints. It’s not about crafting a perfect solution. Just do as much as you can in 30 minutes.
 
