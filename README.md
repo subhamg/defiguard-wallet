@@ -70,9 +70,33 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
 
 ### Quick Task (30 minutes):
+
 ➡ Build a basic wallet interface with Web3.js in the provided codebase.\
 ➡ It should enable sending and receiving ETH.
 
-**Note: This task is designed to give us insight into your approach: how you think through challenges, decide what’s important, and work efficiently under time constraints. It’s not about crafting a perfect solution. Just do as much as you can in 30 minutes.** 
+**Note: This task is designed to give us insight into your approach: how you think through challenges, decide what’s important, and work efficiently under time constraints. It’s not about crafting a perfect solution. Just do as much as you can in 30 minutes.**
 
+## Wallet
 
+This project includes a minimal ETH wallet page built with Web3.js.
+
+- Route: `/wallet`
+- Files:
+  - `src/hooks/useWeb3Wallet.js`
+  - `src/components/WalletCard.jsx`
+  - `src/components/SendEthForm.jsx`
+  - `src/pages/Wallet.jsx`
+
+### Testing steps
+
+1. Start the app and open `/wallet`.
+2. Click "Connect" (MetaMask will prompt). If MetaMask is not installed, you will see a notice.
+3. Verify your address and balance appear.
+4. Send test ETH to your wallet from another wallet; after the next block, the balance updates and an "Incoming ETH detected" notice appears.
+5. To send ETH: enter a recipient and amount, click Send, and observe pending/success feedback. Verify on a block explorer if desired.
+6. Click Disconnect to clear the connected session in the app (MetaMask permissions remain; revoke from the wallet UI if needed).
+
+Notes:
+
+- MetaMask is required. If not installed, the page shows an install notice and connect/send are disabled.
+- Balance updates on new blocks via `eth.subscribe('newBlockHeaders')` when supported, or polling every 10s otherwise.
